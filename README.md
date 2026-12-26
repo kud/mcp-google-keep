@@ -1,7 +1,7 @@
 <div align="center">
 
 ![TypeScript](https://img.shields.io/badge/Python-≥3.11-3776AB?style=flat-square&logo=python&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-FastMCP-8B5CF6?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-Python_SDK-8B5CF6?style=flat-square)
 ![MIT](https://img.shields.io/badge/licence-MIT-22C55E?style=flat-square)
 
 **Search, create, and manage your Google Keep notes directly from Claude, Cursor, or any MCP-compatible AI — 18 tools, credentials in the macOS Keychain.**
@@ -81,6 +81,6 @@ Run the credential setup flow separately:
 uv run python keep_setup.py
 ```
 
-The server lives in `server.py` (FastMCP, all 18 tools); credential setup lives in `keep_setup.py`.
+The server lives in `server.py` (`MCPServer` from the MCP Python SDK, all 18 tools); credential setup lives in `keep_setup.py`.
 
 📚 **Full documentation → [mcp-google-keep/docs](https://kud.io/projects/mcp-google-keep/docs)**
